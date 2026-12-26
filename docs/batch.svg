@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" role="img" aria-labelledby="title">
+  <title id="title">Python Tools — a stack of slide decks passes through PowerPoint to become PDF files</title>
+  <style>
+    text {font-family:Consolas,monospace;fill:#edf6ff}
+    .label {font-size:21px;fill:#ffda60}
+    @media (prefers-reduced-motion:no-preference) {
+      .job {animation:export 3s linear infinite}
+      @keyframes export {0%,100% {opacity:0} 12%,88% {opacity:1} 100% {transform:translateX(224px)}}
+    }
+  </style>
+  <rect width="960" height="230" rx="14" fill="#10253b"/>
+  <path stroke="#385671" d="M0 42H960M408 42V230"/>
+  <g fill="#80b9e3"><circle cx="32" cy="21" r="5"/><circle cx="52" cy="21" r="5"/><circle cx="72" cy="21" r="5"/></g>
+  <text x="926" y="28" font-size="18" text-anchor="end">tools/ppt2pdf_batch.py</text>
+  <text x="34" y="128" font-size="50" font-weight="bold">Python Tools</text>
+  <text x="36" y="171" class="label">&gt;&gt;&gt; batch export</text>
+  <path stroke="#80b9e3" stroke-width="3" stroke-dasharray="5 7" d="M557 117H797"/>
+  <rect class="job" x="561" y="111" width="12" height="12" fill="#ffda60"/>
+  <g stroke="#80b9e3" stroke-width="3" fill="#173c5e">
+    <path d="M487 81V69H589V140H576M476 92V80H578V151H567"/>
+    <rect x="465" y="91" width="102" height="70" rx="3"/>
+    <path d="M482 144V127H495V144M508 144V115H521V144M534 144V103H547V144" fill="#80b9e3"/>
+    <path d="M794 70H851L875 94V163H794ZM851 70V94H875M810 112H859M810 127H859M810 142H841"/>
+  </g>
+  <g text-anchor="middle"><text class="label" x="516" y="198">.pptx</text><text x="680" y="95" font-size="19">PowerPoint</text><text class="label" x="834" y="198">.pdf</text></g>
+</svg>
