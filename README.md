@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/still.svg">
-  <img src="docs/toolkit.svg" alt="Repair a photo locally with a Python script">
+  <img src="docs/toolkit.svg" width="100%" alt="Repair a photo locally with a Python script">
 </picture>
 
 # Python Tools
