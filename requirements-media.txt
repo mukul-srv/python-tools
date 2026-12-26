@@ -1,0 +1,6 @@
+Pillow>=10
+numpy>=1.26
+opencv-python>=4.9
+pypdf>=5
+pytesseract>=0.3.13
+qrcode>=8

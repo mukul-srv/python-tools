@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 204" role="img" aria-labelledby="title">
+  <title id="title">Python Tools: a local script repairs a scratch on a landscape</title>
+  <style>
+    text {font: 26px Consolas, monospace; fill:#ffda60}
+    .title {font:bold 52px Consolas, monospace;fill:#edf6ff}
+    @media (prefers-reduced-motion:no-preference) {
+      .scratch {animation:heal 4s both}
+      .cursor {animation:blink 1s steps(2,end) 4}
+      @keyframes heal {0%,30% {opacity:1} 65%,100% {opacity:0}}
+      @keyframes blink {50% {opacity:0}}
+    }
+  </style>
+  <rect width="800" height="204" rx="13" fill="#10253b"/>
+  <text class="title" x="34" y="94">Photo repair</text>
+  <text x="36" y="146">&gt;&gt;&gt; run locally<tspan class="cursor">_</tspan></text>
+  <rect x="470" y="26" width="300" height="152" rx="8" fill="#224a70"/>
+  <circle cx="697" cy="74" r="28" fill="#ffda60"/>
+  <path fill="#80b9e3" d="M470 142L552 57L640 141L682 108L770 155V170H470Z"/>
+  <path fill="#edf6ff" d="M520 90L552 57L588 91L558 80L544 92L538 84Z"/>
+  <path fill="#173651" d="M470 123L535 152L636 100L699 143L770 126V178H470Z"/>
+  <path class="scratch" opacity="0" d="M608 46L601 80L614 101L605 155" fill="none" stroke="#fff" stroke-width="5"/>
+</svg>
